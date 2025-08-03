@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Page</title>
+</head>
+<body>
+  <h1>Test Page</h1>
+  <p>If you can see this, the web server is working correctly.</p>
+  <p>The issue with the blank page is likely due to:</p>
+  <ol>
+    <li>The HashRouter change should fix routing issues</li>
+    <li>Commenting out the base path in vite.config.js should help with local development</li>
+  </ol>
+  <p>To run the development server, you need to fix the PowerShell execution policy:</p>
+  <pre>Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned</pre>
+  <p>Then run:</p>
+  <pre>npm run dev</pre>
+</body>
+</html>
